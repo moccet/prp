@@ -2148,6 +2148,48 @@ export const servicesData: Record<string, ServiceData> = {
       }
     ]
   },
+  'prf-under-eye': {
+    title: 'Under Eye PRF Treatment',
+    subtitle: 'Periorbital rejuvenation therapy',
+    options: [
+      {
+        code: 'prf-under-eye',
+        name: 'Under Eye PRF Treatment',
+        price: '£350',
+        desc: 'Platelet-Rich Fibrin (PRF) treatment specifically targeting under-eye concerns including dark circles, hollowness, and fine lines. Natural growth factors with longer release than PRP.',
+        duration: '45 MINUTES',
+        tag: '2-3 SESSIONS'
+      }
+    ]
+  },
+  'exosomes-facial': {
+    title: 'Exosomes for Facial Rejuvenation',
+    subtitle: 'Advanced regenerative therapy',
+    options: [
+      {
+        code: 'exosomes-facial',
+        name: 'Exosomes Facial Treatment',
+        price: '£415',
+        desc: 'Cutting-edge exosome therapy delivering concentrated growth factors and signaling molecules for enhanced skin regeneration and rejuvenation. Next-generation regenerative technology.',
+        duration: '60 MINUTES',
+        tag: '2-3 SESSIONS'
+      }
+    ]
+  },
+  'prp-hair-package': {
+    title: 'Hair PRP + Prescription Hair Foam',
+    subtitle: 'Complete hair restoration package',
+    options: [
+      {
+        code: 'prp-hair-package',
+        name: 'Hair PRP + Prescription Hair Foam',
+        price: '£595',
+        desc: 'Comprehensive hair restoration combining PRP therapy with prescription-grade topical treatment for enhanced results. Includes PRP session plus medical-grade hair foam formulation.',
+        duration: '60 MINUTES',
+        tag: '3-6 SESSIONS'
+      }
+    ]
+  },
   'skin-cancer-screening': {
     title: 'Skin Cancer Screening',
     subtitle: 'Advanced AI-powered skin cancer detection',

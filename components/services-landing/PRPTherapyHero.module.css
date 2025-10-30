@@ -1,0 +1,200 @@
+/* Hero Section */
+.hero {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background: #FFFFFF;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Hero Container */
+.heroContainer {
+  width: 100%;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100%;
+}
+
+/* Left Side - Content */
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 6rem 4rem 8rem;
+  background: #FFFFFF;
+}
+
+/* Title */
+.heroTitle {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.15;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.titleItalic {
+  font-family: var(--font-playfair, 'Playfair Display', Georgia, serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Subtitle */
+.heroSubtitle {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #4A4A4A;
+  margin: 0 0 2.5rem 0;
+  max-width: 600px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Buttons */
+.heroButtons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.primaryButton {
+  background: #1a1a1a;
+  color: #FFFFFF;
+  padding: 0.625rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: 2px solid #1a1a1a;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.primaryButton:hover {
+  background: #000000;
+  border-color: #000000;
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  background: transparent;
+  color: #1a1a1a;
+  padding: 0.625rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: 2px solid #E5E5E5;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.secondaryButton:hover {
+  border-color: #1a1a1a;
+  background: #F9F9F9;
+}
+
+.arrowIcon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Right Side - Image */
+.heroImage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  height: 100%;
+  max-height: 100vh;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-height: 100vh;
+}
+
+.heroImageElement {
+  width: 100%;
+  height: 100%;
+  max-height: 100vh;
+  object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .heroContent {
+    padding: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroContainer {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .heroContent {
+    padding: 6rem 2rem 4rem 2rem;
+    order: 1;
+  }
+
+  .heroImage {
+    min-height: 50vh;
+    order: 2;
+  }
+
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+
+  .heroButtons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroContent {
+    padding: 5rem 1.5rem 3rem 1.5rem;
+  }
+
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 0.95rem;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    padding: 0.875rem 1.5rem;
+    font-size: 0.9375rem;
+  }
+
+  .heroImage {
+    min-height: 40vh;
+  }
+}

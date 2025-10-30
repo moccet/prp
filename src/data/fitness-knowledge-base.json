@@ -1,0 +1,62 @@
+[
+  {
+    "id": "workout_basics_1",
+    "category": "fitness",
+    "title": "Basic Workout Principles",
+    "content": "Progressive overload is the foundation of effective strength training. Gradually increase weight, reps, or sets over time. Start with compound movements like squats, deadlifts, bench press, and rows. Aim for 3-4 sets of 8-12 reps for muscle building, 1-5 reps for strength, and 12+ reps for endurance."
+  },
+  {
+    "id": "nutrition_macros_1",
+    "category": "nutrition",
+    "title": "Macronutrient Basics",
+    "content": "Protein: 0.8-1.2g per kg body weight for general health, 1.6-2.2g per kg for muscle building. Carbohydrates: 3-7g per kg body weight depending on activity level. Fats: 20-35% of total calories. Prioritize whole foods, lean proteins, complex carbs, and healthy fats."
+  },
+  {
+    "id": "cardio_guidelines_1",
+    "category": "fitness",
+    "title": "Cardiovascular Exercise Guidelines",
+    "content": "Adults should aim for 150 minutes of moderate-intensity or 75 minutes of vigorous-intensity cardio per week. HIIT (High-Intensity Interval Training) can be effective for fat loss and cardiovascular health in shorter time frames. Mix steady-state and interval training for optimal results."
+  },
+  {
+    "id": "hydration_1",
+    "category": "nutrition",
+    "title": "Hydration for Performance",
+    "content": "Drink 8-10 glasses of water daily, more during exercise. Pre-workout: 16-20oz 2-3 hours before, 8oz 15-20 minutes before. During workout: 6-12oz every 15-20 minutes for exercises over 1 hour. Post-workout: 150% of fluid lost through sweat."
+  },
+  {
+    "id": "recovery_1",
+    "category": "fitness",
+    "title": "Recovery and Rest",
+    "content": "Allow 48-72 hours between training the same muscle groups. Get 7-9 hours of quality sleep for optimal recovery. Active recovery with light walking or stretching can help reduce soreness. Nutrition within 30 minutes post-workout aids recovery."
+  },
+  {
+    "id": "meal_timing_1",
+    "category": "nutrition",
+    "title": "Meal Timing and Pre/Post Workout Nutrition",
+    "content": "Pre-workout (1-2 hours): Complex carbs + moderate protein. Post-workout (within 30 minutes): Protein + simple carbs in 3:1 or 4:1 ratio. For muscle gain, aim for 20-30g protein every 3-4 hours throughout the day."
+  },
+  {
+    "id": "strength_training_1",
+    "category": "fitness",
+    "title": "Strength Training Fundamentals",
+    "content": "Focus on major movement patterns: squat, hinge (deadlift), push, pull, carry. Train 2-4 times per week with progressive overload. Form is crucial - start with bodyweight or light weights. Rest 2-3 minutes between sets for strength, 1-2 minutes for hypertrophy."
+  },
+  {
+    "id": "weight_management_1",
+    "category": "nutrition",
+    "title": "Weight Management Principles",
+    "content": "For weight loss: Create a moderate caloric deficit of 300-500 calories daily. For muscle gain: Slight caloric surplus of 200-300 calories daily. Track progress through measurements, photos, and performance rather than just scale weight."
+  },
+  {
+    "id": "injury_prevention_1",
+    "category": "fitness",
+    "title": "Injury Prevention",
+    "content": "Always warm up with 5-10 minutes of light cardio and dynamic stretching. Cool down with static stretching. Listen to your body - distinguish between muscle fatigue and pain. Gradually increase training intensity and volume."
+  },
+  {
+    "id": "supplements_1",
+    "category": "nutrition",
+    "title": "Essential Supplements",
+    "content": "Creatine monohydrate: 3-5g daily for strength and power. Protein powder: Convenience for meeting protein goals. Vitamin D: Especially important for those with limited sun exposure. Omega-3: 1-2g daily for inflammation and heart health. Always prioritize whole foods first."
+  }
+]

@@ -8,8 +8,8 @@ import {
   useElements,
 } from '@stripe/react-stripe-js'
 import { loadStripe } from '@stripe/stripe-js'
-import { useAbandonedBookingTracking } from '@/hooks/useAbandonedBookingTracking'
-import { updateAbandonedBookingWithPaymentIntent } from '@/lib/abandonedBookings'
+import { useAbandonedBookingTracking } from '../hooks/useAbandonedBookingTracking'
+import { updateAbandonedBookingWithPaymentIntent } from '../src/lib/abandonedBookings'
 
 const stripePromise = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY 
   ? loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY)

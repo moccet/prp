@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { bookingAPI, AvailabilitySlot, ServiceLocation, mapServiceToAPIService } from '@/lib/booking-api'
+import { bookingAPI, AvailabilitySlot, ServiceLocation, mapServiceToAPIService } from '../src/lib/booking-api'
 
 interface AvailabilitySelectorProps {
   service: string;

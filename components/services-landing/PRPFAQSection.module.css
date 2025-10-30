@@ -1,0 +1,163 @@
+/* Section */
+.section {
+  width: 100%;
+  background: #FFFFFF;
+  padding: 5rem 2rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Title */
+.title {
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0 0 3rem 0;
+  text-align: center;
+  font-family: var(--font-playfair, 'Playfair Display', Georgia, serif);
+  line-height: 1.2;
+}
+
+/* FAQ List */
+.faqList {
+  display: flex;
+  flex-direction: column;
+}
+
+/* FAQ Item */
+.faqItem {
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.faqItem:last-child {
+  border-bottom: none;
+}
+
+/* FAQ Question Button */
+.faqQuestion {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.75rem 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  transition: color 0.2s ease;
+}
+
+.faqQuestion:hover {
+  color: #4A4A4A;
+}
+
+.faqQuestion span {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+/* Arrow Icon */
+.arrow {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  color: #1a1a1a;
+  transition: transform 0.3s ease;
+}
+
+.arrowOpen {
+  transform: rotate(90deg);
+}
+
+/* FAQ Answer */
+.faqAnswer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faqAnswerOpen {
+  max-height: 500px;
+  transition: max-height 0.5s ease;
+}
+
+.faqAnswerContent {
+  padding: 0 0 2rem 0;
+}
+
+.faqAnswerContent p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #4A4A4A;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .section {
+    padding: 4rem 1.5rem;
+  }
+
+  .title {
+    font-size: 2rem;
+    margin: 0 0 2.5rem 0;
+  }
+
+  .faqQuestion {
+    padding: 1.5rem 0;
+    font-size: 1.0625rem;
+  }
+
+  .faqQuestion span {
+    padding-right: 1.5rem;
+  }
+
+  .faqAnswerContent {
+    padding: 0 0 1.5rem 0;
+  }
+
+  .faqAnswerContent p {
+    font-size: 0.9375rem;
+  }
+
+  .arrow {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 3rem 1rem;
+  }
+
+  .title {
+    font-size: 1.75rem;
+    margin: 0 0 2rem 0;
+  }
+
+  .faqQuestion {
+    padding: 1.25rem 0;
+    font-size: 1rem;
+  }
+
+  .faqQuestion span {
+    padding-right: 1rem;
+  }
+
+  .faqAnswerContent {
+    padding: 0 0 1.25rem 0;
+  }
+
+  .faqAnswerContent p {
+    font-size: 0.875rem;
+  }
+}

@@ -16,7 +16,7 @@ const TopBar = ({ isSidebarOpen, onToggleSidebar, showCart, cartCount = 0, onCar
   return (
     <div className="fixed top-0 left-0 right-0 h-16 bg-white border-b border-gray-200 z-[60] flex items-center px-8">
       {/* Logo */}
-      <Link href="https://thewellnesslondon.com" className="flex items-center gap-4">
+      <Link href="/" className="flex items-center gap-4">
         <h1
           className="text-2xl font-normal text-gray-800 cursor-pointer hover:opacity-80 transition-opacity"
           style={{ fontFamily: 'var(--font-playfair, "Playfair Display", serif)' }}

@@ -1,14 +1,14 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { servicesData } from '@/data/servicesData'
-import { BookingData } from '@/types/services'
+import { servicesData } from '../src/data/servicesData'
+import { BookingData } from '../src/types/services'
 import StripePaymentWithDiscount from './StripePaymentWithDiscount'
 import GLP1HealthQuestionnaire from './GLP1HealthQuestionnaire'
 import AvailabilitySelector from './AvailabilitySelector'
-import { bookingAPI, AvailabilitySlot, ServiceLocation, mapServiceToAPIService, mapGenderToAPI } from '@/lib/booking-api'
-import { orderAPI, mapBookingToPatientInfo } from '@/lib/order-api'
-import { captureAbandonedBooking, updateAbandonedBookingWithPaymentIntent } from '@/lib/abandonedBookings'
+import { bookingAPI, AvailabilitySlot, ServiceLocation, mapServiceToAPIService, mapGenderToAPI } from '../src/lib/booking-api'
+import { orderAPI, mapBookingToPatientInfo } from '../src/lib/order-api'
+import { captureAbandonedBooking, updateAbandonedBookingWithPaymentIntent } from '../src/lib/abandonedBookings'
 
 interface BookingSidePanelProps {
   isOpen: boolean
